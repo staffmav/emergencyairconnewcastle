@@ -1,0 +1,55 @@
+:root {
+  /* Brand palette */
+  --color-primary: #0b2545; /* deep navy */
+  --color-primary-700: #0d2c54;
+  --color-primary-900: #07182e;
+  --color-accent: #e63946; /* emergency red — CTAs only */
+  --color-accent-600: #cf2c39;
+  --color-accent-700: #b3242f;
+  --color-teal: #2ec4b6; /* cool air-con teal */
+  --color-teal-700: #1f9c90;
+
+  /* Surfaces */
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f7fb; /* cool off-white */
+  --color-border: #dde5ef;
+
+  /* Text */
+  --color-heading: #0b2545;
+  --color-text: #1f2a3d;
+  --color-muted: #5b6b82;
+  --color-on-dark: #eef4fb;
+  --color-on-dark-muted: #aec3dd;
+
+  /* Status */
+  --color-success: #2e7d32;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(11, 37, 69, 0.08);
+  --shadow: 0 4px 24px rgba(11, 37, 69, 0.08);
+  --shadow-lg: 0 12px 40px rgba(11, 37, 69, 0.14);
+
+  /* Layout */
+  --maxw: 1200px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --section-pad: clamp(2.5rem, 6vw, 4rem);
+
+  /* Sticky call bar height (mobile) — used to pad the body so nothing hides behind it */
+  --callbar-h: 64px;
+
+  /* Type scale (fluid) */
+  --fs-h1: clamp(2rem, 1.2rem + 4vw, 3.5rem);
+  --fs-h2: clamp(1.55rem, 1.1rem + 2.2vw, 2.4rem);
+  --fs-h3: clamp(1.2rem, 1rem + 1vw, 1.5rem);
+  --fs-body: clamp(1rem, 0.97rem + 0.15vw, 1.125rem);
+  --fs-small: 0.9375rem;
+
+  /* Easing / motion */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
